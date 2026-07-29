@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
-import { getSupabase } from '../lib/supabase';
+import { getSupabase } from '../../lib/supabase';
 
 export async function getServerSideProps() {
   const supabase = getSupabase();

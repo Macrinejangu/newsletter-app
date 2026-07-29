@@ -46,7 +46,7 @@ export default function Post({ post }) {
       </Head>
       <main style={styles.main}>
         <div style={styles.wrap}>
-          <Link href="/" style={styles.back}>
+          <Link href="/blog" style={styles.back}>
             &larr; Back to all posts
           </Link>
           <p style={styles.date}>{formatDate(post.published_at)}</p>
