@@ -1,0 +1,26 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --pink: #FF4D8D;
+  --pink-light: #FFE0ED;
+  --sky: #4DC9F6;
+  --sky-light: #E0F6FF;
+  --white: #FFFFFF;
+  --off: #F8F9FC;
+  --ink: #1A1A2E;
+  --ink-mid: #4A4A6A;
+  --ink-soft: #8888A8;
+  --line: #EAEAF2;
+  --body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --display: 'Sora', system-ui, sans-serif;
+  --radius: 16px;
+}
+
+html, body {
+  background: var(--off);
+  color: var(--ink);
+  font-family: var(--body);
+  line-height: 1.7;
+}
+
+a { color: inherit; }
