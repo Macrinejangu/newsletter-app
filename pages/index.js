@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import { Nav, Hero, Stats, About, Skills } from '../components/PortfolioTop';
 import { Projects, Experience } from '../components/PortfolioWork';
-import { Testimonials, LiveDemo, Speaking, Creative, Contact, Footer } from '../components/PortfolioBottom';
+import { Testimonials, LiveDemo, Speaking, Creative, Newsletter, Contact, Footer } from '../components/PortfolioBottom';
 
 export default function Home() {
   return (
@@ -26,6 +26,9 @@ export default function Home() {
           <LiveDemo />
         </div>
         <Speaking />
+        <div className="py-4">
+          <Newsletter />
+        </div>
         <Creative />
         <Contact />
         <Footer />

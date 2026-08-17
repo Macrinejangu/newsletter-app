@@ -5,20 +5,20 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const links = [
     ['About', '#about'], ['Experience', '#experience'], ['Work', '#work'],
-    ['Kind Words', '#testimonials'], ['Speaking', '#speaking'], ['Contact', '#contact'],
+    ['Kind Words', '#testimonials'], ['Speaking', '#speaking'], ['Newsletter', '#newsletter'], ['Contact', '#contact'],
   ];
   return (
     <nav className="sticky top-0 z-50 flex items-center justify-between px-6 md:px-[120px] py-4 md:py-8 bg-cream/90 backdrop-blur">
       <a href="#top" className="bg-white flex gap-2.5 items-center px-4 py-2.5 rounded-full shadow-clay shrink-0">
         <span className="w-6 h-6 rounded-xl bg-gradient-to-r from-[#fadce5] to-[#e5dcf9]" />
-        <span className="font-display font-extrabold text-ink text-[18px] whitespace-nowrap">Macrine Jangu</span>
+        <span className="font-display font-extrabold text-ink text-[20px] whitespace-nowrap">Macrine Jangu</span>
       </a>
-      <ul className="hidden lg:flex bg-white font-body font-semibold gap-7 items-center px-6 py-2.5 rounded-full shadow-clay text-ink-soft text-[14px] whitespace-nowrap">
+      <ul className="hidden lg:flex bg-white font-body font-semibold gap-7 items-center px-6 py-2.5 rounded-full shadow-clay text-ink-soft text-[16px] whitespace-nowrap">
         {links.map(([label, href]) => (
           <li key={href}><a href={href} className="hover:text-ink transition-colors">{label}</a></li>
         ))}
       </ul>
-      <a href="#contact" className="hidden md:flex bg-white border-2 border-lav-border items-center px-6 py-3 rounded-full shadow-clay shrink-0 font-display font-extrabold text-ink text-[14px] whitespace-nowrap">
+      <a href="#contact" className="hidden md:flex bg-white border-2 border-lav-border items-center px-6 py-3 rounded-full shadow-clay shrink-0 font-display font-extrabold text-ink text-[16px] whitespace-nowrap">
         Get in Touch 👋
       </a>
       <button onClick={() => setOpen(!open)} aria-label="Toggle menu" className="lg:hidden flex flex-col justify-center gap-1.5 w-9 h-9 bg-white rounded-full shadow-clay-sm shrink-0">
@@ -44,20 +44,20 @@ export function Hero() {
       <div className="flex flex-1 flex-col gap-8 items-start w-full">
         <div className="flex flex-col gap-4 items-start w-full">
           <div className="bg-peach-bg border-2 border-peach-border flex items-start px-4 py-2.5 rounded-full shadow-clay-sm">
-            <p className="font-display font-extrabold text-ink text-[13px] md:text-[14px] whitespace-nowrap">✨ Software Engineer · AI &amp; Automation</p>
+            <p className="font-display font-extrabold text-ink text-[15px] md:text-[16px] whitespace-nowrap">✨ Software Engineer · AI &amp; Automation</p>
           </div>
           <h1 className="font-display font-extrabold leading-[1.05] text-ink text-[40px] md:text-[64px] w-full">
             Most engineers build. I build and explain.
           </h1>
-          <p className="font-body leading-[1.6] text-ink-soft text-[16px] md:text-[18px] w-full">
+          <p className="font-body leading-[1.6] text-ink-soft text-[18px] md:text-[20px] w-full">
             Hi, I&apos;m Macrine! Most junior engineers can build. Fewer can walk a non-technical team through what they built and why it matters. I do both, because I spent years doing the second one professionally before I learned the first.
           </p>
         </div>
         <div className="flex gap-4 items-center flex-wrap">
-          <a href="#work" className="bg-gradient-to-r from-[#e5dcf9] to-[#d6eaf8] flex items-start px-8 py-[18px] rounded-full shadow-clay font-display font-extrabold text-ink text-[16px] whitespace-nowrap">
+          <a href="#work" className="bg-gradient-to-r from-[#e5dcf9] to-[#d6eaf8] flex items-start px-8 py-[18px] rounded-full shadow-clay font-display font-extrabold text-ink text-[18px] whitespace-nowrap">
             View my work
           </a>
-          <a href="#contact" className="bg-white flex items-start px-6 py-4 rounded-full shadow-clay font-body font-bold text-ink text-[16px] whitespace-nowrap">
+          <a href="#contact" className="bg-white flex items-start px-6 py-4 rounded-full shadow-clay font-body font-bold text-ink text-[18px] whitespace-nowrap">
             Get in touch
           </a>
         </div>
@@ -68,7 +68,7 @@ export function Hero() {
         </div>
         <div className="absolute -bottom-2 right-2 bg-white flex items-center gap-2 px-4 py-2.5 rounded-full shadow-clay">
           <span className="w-2 h-2 rounded-full bg-green-500" />
-          <span className="font-body font-bold text-ink text-[13px] whitespace-nowrap">Available for work</span>
+          <span className="font-body font-bold text-ink text-[15px] whitespace-nowrap">Available for work</span>
         </div>
       </div>
     </section>
@@ -93,8 +93,8 @@ export function Stats() {
             <span className={`${badge[s.accent]} flex items-center justify-center rounded-2xl w-9 h-9 shadow-clay-inset text-base`}>✨</span>
           </div>
           <div className="flex flex-col gap-1 items-start w-full">
-            <p className="font-display font-bold text-ink text-[16px] w-full">{s.label}</p>
-            <p className="font-body text-ink-soft text-[13px] leading-[1.4] w-full">{s.desc}</p>
+            <p className="font-display font-bold text-ink text-[18px] w-full">{s.label}</p>
+            <p className="font-body text-ink-soft text-[15px] leading-[1.4] w-full">{s.desc}</p>
           </div>
         </div>
       ))}
@@ -111,9 +111,9 @@ export function About() {
           <div className="bg-sky-bg flex flex-col gap-2 items-start p-4 rounded-[20px] w-full">
             <div className="flex gap-2 items-center">
               <span className="flex items-center justify-center rounded-[14px] w-7 h-7 bg-sky-border shadow-clay-inset text-xs">💻</span>
-              <p className="font-display font-bold text-ink text-[16px]">Software Engineering</p>
+              <p className="font-display font-bold text-ink text-[18px]">Software Engineering</p>
             </div>
-            <p className="font-body text-ink-soft text-[13px]">Full-stack builds, FastAPI backends, Next.js frontends, and production-ready databases.</p>
+            <p className="font-body text-ink-soft text-[15px]">Full-stack builds, FastAPI backends, Next.js frontends, and production-ready databases.</p>
           </div>
           <div className="w-full flex justify-center">
             <span className="flex items-center justify-center rounded-[14px] w-7 h-7 bg-[#fcf3cf] shadow-clay-inset text-xs">↓</span>
@@ -121,21 +121,21 @@ export function About() {
           <div className="bg-peach-bg flex flex-col gap-2 items-start p-4 rounded-[20px] w-full">
             <div className="flex gap-2 items-center">
               <span className="flex items-center justify-center rounded-[14px] w-7 h-7 bg-peach-border shadow-clay-inset text-xs">📣</span>
-              <p className="font-display font-bold text-ink text-[16px]">Growth &amp; Communications</p>
+              <p className="font-display font-bold text-ink text-[18px]">Growth &amp; Communications</p>
             </div>
-            <p className="font-body text-ink-soft text-[13px]">Campaign strategy, CRM architecture, journalism, and brand communication at scale.</p>
+            <p className="font-body text-ink-soft text-[15px]">Campaign strategy, CRM architecture, journalism, and brand communication at scale.</p>
           </div>
         </div>
       </div>
       <div className="flex flex-1 flex-col gap-6 items-start w-full">
         <h2 className="font-display font-extrabold text-ink text-[32px] md:text-[40px]">Who I am</h2>
-        <p className="font-body leading-[1.6] text-ink-soft text-[16px]">
+        <p className="font-body leading-[1.6] text-ink-soft text-[18px]">
           I trained in software engineering at Moringa School. Before software, I ran growth operations, technical infrastructure, and communications at Ascend Growth Partners, a remote-first staffing firm still building its own systems as it grew.
         </p>
-        <p className="font-body leading-[1.6] text-ink-soft text-[16px]">
+        <p className="font-body leading-[1.6] text-ink-soft text-[18px]">
           I know exactly how systems fail in production. I was the one who got the call when they did. That experience made me a better engineer, one who builds for the people who have to use it, not just the machines that run it.
         </p>
-        <a href="#work" className="bg-[#fcf3cf] flex items-start px-7 py-3.5 rounded-full shadow-clay-sm font-display font-extrabold text-ink text-[14px]">See My Work →</a>
+        <a href="#work" className="bg-[#fcf3cf] flex items-start px-7 py-3.5 rounded-full shadow-clay-sm font-display font-extrabold text-ink text-[16px]">See My Work →</a>
       </div>
     </section>
   );
@@ -151,7 +151,7 @@ export function Skills() {
     <section className="bg-white flex flex-col gap-10 md:gap-14 items-start px-6 md:px-[120px] py-16 md:py-[100px] rounded-t-[48px] shadow-clay">
       <div className="flex flex-col gap-3 items-center w-full">
         <div className="bg-cream flex items-start px-3.5 py-1.5 rounded-full shadow-clay-sm">
-          <p className="font-display font-extrabold text-ink-soft text-[12px] uppercase">Superpowers</p>
+          <p className="font-display font-extrabold text-ink-soft text-[14px] uppercase">Superpowers</p>
         </div>
         <h2 className="font-display font-extrabold text-ink text-[32px] md:text-[40px] text-center">What I Bring</h2>
       </div>
@@ -160,9 +160,9 @@ export function Skills() {
           <div key={s.title} className="bg-white border border-cream flex flex-1 flex-col gap-4 items-start p-6 rounded-3xl shadow-clay">
             <div className="flex gap-4 items-center w-full">
               <span className={`${s.bg} flex items-center justify-center rounded-[22px] w-11 h-11 shadow-clay-inset text-lg shrink-0`}>{s.icon}</span>
-              <p className="font-display font-bold text-ink text-[18px]">{s.title}</p>
+              <p className="font-display font-bold text-ink text-[20px]">{s.title}</p>
             </div>
-            <p className="font-body leading-[1.5] text-ink-soft text-[14px]">{s.desc}</p>
+            <p className="font-body leading-[1.5] text-ink-soft text-[16px]">{s.desc}</p>
           </div>
         ))}
       </div>
