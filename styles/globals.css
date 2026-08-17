@@ -1,3 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
@@ -14,13 +18,8 @@
   --body: 'Plus Jakarta Sans', system-ui, sans-serif;
   --display: 'Sora', system-ui, sans-serif;
   --radius: 16px;
-}
-
-html, body {
-  background: var(--off);
-  color: var(--ink);
-  font-family: var(--body);
-  line-height: 1.7;
+  --font-display: 'Bricolage Grotesque', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
 }
 
 a { color: inherit; }
