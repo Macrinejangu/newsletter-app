@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: 'class',
   content: [
     './pages/**/*.{js,jsx}',
     './components/**/*.{js,jsx}',
@@ -7,22 +8,23 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        cream: '#f5f1eb',
-        ink: '#2e2a38',
-        'ink-soft': '#6b6577',
-        peach: { bg: '#fff7f4', border: '#fcded2' },
-        sky: { bg: '#f4faff', border: '#d6eaf8' },
-        lav: { bg: '#faf8ff', border: '#e5dcf9' },
-        mint: { bg: '#f2fdf7', border: '#d3f3e5' },
+        cream: 'rgb(var(--color-cream) / <alpha-value>)',
+        white: 'rgb(var(--color-surface) / <alpha-value>)',
+        ink: 'rgb(var(--color-ink) / <alpha-value>)',
+        'ink-soft': 'rgb(var(--color-ink-soft) / <alpha-value>)',
+        peach: { bg: 'rgb(var(--color-peach-bg) / <alpha-value>)', border: 'rgb(var(--color-peach-border) / <alpha-value>)' },
+        sky: { bg: 'rgb(var(--color-sky-bg) / <alpha-value>)', border: 'rgb(var(--color-sky-border) / <alpha-value>)' },
+        lav: { bg: 'rgb(var(--color-lav-bg) / <alpha-value>)', border: 'rgb(var(--color-lav-border) / <alpha-value>)' },
+        mint: { bg: 'rgb(var(--color-mint-bg) / <alpha-value>)', border: 'rgb(var(--color-mint-border) / <alpha-value>)' },
       },
       fontFamily: {
         display: ['var(--font-display)', 'sans-serif'],
         body: ['var(--font-body)', 'sans-serif'],
       },
       boxShadow: {
-        clay: '8px 8px 20px 0px #d5cdc5, -8px -8px 16px 0px white',
-        'clay-sm': '4px 4px 10px 0px #d5cdc5, -4px -4px 8px 0px white',
-        'clay-inset': 'inset 2px 2px 4px 0px rgba(0,0,0,0.08), inset -2px -2px 4px 0px rgba(255,255,255,0.5)',
+        clay: 'var(--shadow-clay)',
+        'clay-sm': 'var(--shadow-clay-sm)',
+        'clay-inset': 'var(--shadow-clay-inset)',
       },
     },
   },
