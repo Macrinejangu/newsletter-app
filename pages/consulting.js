@@ -1,13 +1,11 @@
 import Head from 'next/head';
 import Link from 'next/link';
 
-const PAYMENT_LINK = process.env.NEXT_PUBLIC_INTASEND_PAYMENT_LINK || 'https://pay.intasend.com/YOUR-LINK';
+const PAYMENT_LINK = process.env.NEXT_PUBLIC_INTASEND_PAYMENT_LINK || 'https://payment.intasend.com/pay/2194b9da-f4a6-48ae-b705-cf21642504b1/';
 const DISCOVERY_LINK = process.env.NEXT_PUBLIC_CALCOM_30MIN || 'https://cal.com/macrine-jangu/30min';
 
-// Flip to true once IntaSend KYC is approved and PAYMENT_LINK above
-// is a real link. That's the only change needed to turn paid
-// booking back on.
-const PAID_BOOKING_ENABLED = false;
+// KYC approved, real IntaSend link wired in above. Paid booking is live.
+const PAID_BOOKING_ENABLED = true;
 
 export default function Consulting() {
   return (

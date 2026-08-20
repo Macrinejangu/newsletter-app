@@ -10,9 +10,9 @@ export function Projects() {
     <section id="work" className="flex flex-col gap-10 md:gap-14 items-start max-w-[1560px] mx-auto px-6 md:px-[120px] py-16 md:py-[100px]">
       <div className="flex flex-col gap-3 items-start w-full">
         <div className="bg-cream flex items-start px-3.5 py-1.5 rounded-full shadow-clay-sm">
-          <p className="font-display font-extrabold text-ink-soft text-[17px] uppercase">Selected Work</p>
+          <p className="font-display font-extrabold text-ink-soft text-[14px] uppercase">Selected Work</p>
         </div>
-        <h2 className="font-display font-extrabold text-ink text-[32px] md:text-[48px] max-w-3xl">
+        <h2 className="font-display font-extrabold text-ink text-[24px] md:text-[36px] max-w-3xl">
           Work that solved an actual problem, not a portfolio line.
         </h2>
       </div>
@@ -28,13 +28,13 @@ export function Projects() {
             </div>
             <div className="flex flex-col gap-3 items-start pb-2 px-2 w-full">
               <div className="flex flex-col gap-1 items-start w-full">
-                <p className={`font-body font-bold text-[17px] uppercase ${accentTxt[p.accent]}`}>{p.category}</p>
-                <p className="font-display font-extrabold text-ink text-[22px] md:text-[26px]">{p.title}</p>
+                <p className={`font-body font-bold text-[14px] uppercase ${accentTxt[p.accent]}`}>{p.category}</p>
+                <p className="font-display font-extrabold text-ink text-[17px] md:text-[20px]">{p.title}</p>
               </div>
-              <p className="font-body leading-[1.5] text-ink-soft text-[19px]">{p.desc}</p>
+              <p className="font-body leading-[1.5] text-ink-soft text-[15px]">{p.desc}</p>
               <div className="flex flex-wrap gap-2 items-start w-full">
                 {p.tags.map((t) => (
-                  <span key={t} className="bg-cream flex items-start px-3 py-1.5 rounded-full font-body font-medium text-ink text-[17px] whitespace-nowrap">{t}</span>
+                  <span key={t} className="bg-cream flex items-start px-3 py-1.5 rounded-full font-body font-medium text-ink text-[14px] whitespace-nowrap">{t}</span>
                 ))}
               </div>
             </div>
@@ -45,28 +45,28 @@ export function Projects() {
       {active && (
         <div className="fixed inset-0 z-[100] bg-ink/40 flex items-center justify-center p-4" onClick={() => setActive(null)}>
           <div className="bg-white rounded-[32px] shadow-clay max-w-2xl w-full max-h-[85vh] overflow-y-auto p-8 md:p-10" onClick={(e) => e.stopPropagation()}>
-            <p className={`font-body font-bold text-[17px] uppercase ${accentTxt[active.accent]}`}>{active.category}</p>
-            <h3 className="font-display font-extrabold text-ink text-[30px] md:text-[38px] mt-2 mb-1">{active.title}</h3>
+            <p className={`font-body font-bold text-[14px] uppercase ${accentTxt[active.accent]}`}>{active.category}</p>
+            <h3 className="font-display font-extrabold text-ink text-[22px] md:text-[28px] mt-2 mb-1">{active.title}</h3>
             <p className="font-body text-ink-soft text-[20px] mb-6">{active.desc}</p>
 
             <p className="font-display font-bold text-ink text-[20px] mb-2">The problem</p>
-            <p className="font-body text-ink-soft text-[19px] leading-[1.7] mb-5">{active.problem}</p>
+            <p className="font-body text-ink-soft text-[15px] leading-[1.7] mb-5">{active.problem}</p>
 
             <p className="font-display font-bold text-ink text-[20px] mb-2">What I built</p>
             <ul className="list-disc pl-5 mb-5 flex flex-col gap-2">
-              {active.what.map((w, i) => <li key={i} className="font-body text-ink-soft text-[19px] leading-[1.6]">{w}</li>)}
+              {active.what.map((w, i) => <li key={i} className="font-body text-ink-soft text-[15px] leading-[1.6]">{w}</li>)}
             </ul>
 
             <p className="font-display font-bold text-ink text-[20px] mb-2">Outcome</p>
-            <p className="bg-mint-bg border border-mint-border rounded-2xl p-4 font-body text-ink text-[19px] leading-[1.6] mb-5">{active.outcome}</p>
+            <p className="bg-mint-bg border border-mint-border rounded-2xl p-4 font-body text-ink text-[15px] leading-[1.6] mb-5">{active.outcome}</p>
 
             <p className="font-display font-bold text-ink text-[20px] mb-2">What I'd do differently</p>
-            <p className="font-body text-ink-soft text-[19px] leading-[1.6] mb-6">{active.reflection}</p>
+            <p className="font-body text-ink-soft text-[15px] leading-[1.6] mb-6">{active.reflection}</p>
 
             <div className="flex gap-3 flex-wrap">
-              {active.live && <a href={active.live} target="_blank" rel="noopener noreferrer" className="bg-gradient-to-r from-[#e5dcf9] to-[#d6eaf8] px-6 py-3 rounded-full shadow-clay-sm font-display font-extrabold text-ink text-[19px]">View Live →</a>}
-              {active.code && <a href={active.code} target="_blank" rel="noopener noreferrer" className="bg-cream px-6 py-3 rounded-full shadow-clay-sm font-display font-extrabold text-ink text-[19px]">View Code →</a>}
-              <button onClick={() => setActive(null)} className="bg-white border border-cream px-6 py-3 rounded-full font-body font-bold text-ink-soft text-[19px] ml-auto">Close</button>
+              {active.live && <a href={active.live} target="_blank" rel="noopener noreferrer" className="bg-gradient-to-r from-[#e5dcf9] to-[#d6eaf8] px-6 py-3 rounded-full shadow-clay-sm font-display font-extrabold text-ink text-[15px]">View Live →</a>}
+              {active.code && <a href={active.code} target="_blank" rel="noopener noreferrer" className="bg-cream px-6 py-3 rounded-full shadow-clay-sm font-display font-extrabold text-ink text-[15px]">View Code →</a>}
+              <button onClick={() => setActive(null)} className="bg-white border border-cream px-6 py-3 rounded-full font-body font-bold text-ink-soft text-[15px] ml-auto">Close</button>
             </div>
           </div>
         </div>
@@ -77,15 +77,15 @@ export function Projects() {
 
 function TimelineCard({ item, dotColor, labelColor, side }) {
   const label = (
-    <span className={`${labelColor} inline-flex items-start px-4 py-2 rounded-full shadow-clay-sm font-display font-bold text-ink text-[18px] md:text-[19px] whitespace-nowrap`}>
+    <span className={`${labelColor} inline-flex items-start px-4 py-2 rounded-full shadow-clay-sm font-display font-bold text-ink text-[15px] md:text-[15px] whitespace-nowrap`}>
       {item.dates}
     </span>
   );
   const card = (
     <div className="bg-white flex flex-col items-start p-5 rounded-3xl shadow-clay w-full">
-      <p className="font-display font-bold text-ink text-[21px] md:text-[24px] w-full">{item.role}</p>
-      <p className={`font-body font-semibold ${dotColor} text-[18px] md:text-[19px] w-full mb-1`}>{item.company}</p>
-      <p className="font-body text-ink-soft text-[17px] md:text-[18px] leading-[1.5] w-full">{item.desc}</p>
+      <p className="font-display font-bold text-ink text-[16px] md:text-[18px] w-full">{item.role}</p>
+      <p className={`font-body font-semibold ${dotColor} text-[15px] md:text-[15px] w-full mb-1`}>{item.company}</p>
+      <p className="font-body text-ink-soft text-[14px] md:text-[15px] leading-[1.5] w-full">{item.desc}</p>
     </div>
   );
   return (
@@ -113,10 +113,10 @@ export function Experience() {
     <section id="experience" className="bg-white flex flex-col gap-10 md:gap-16 items-start max-w-[1560px] mx-auto px-6 md:px-[120px] py-16 md:py-[100px] rounded-[36px] md:rounded-[48px] shadow-clay">
       <div className="flex flex-col gap-3 items-center w-full">
         <div className="bg-cream flex items-start px-3.5 py-1.5 rounded-full shadow-clay-sm">
-          <p className="font-display font-extrabold text-ink-soft text-[17px] uppercase">My Timeline</p>
+          <p className="font-display font-extrabold text-ink-soft text-[14px] uppercase">My Timeline</p>
         </div>
-        <h2 className="font-display font-extrabold text-ink text-[38px] md:text-[48px] text-center">Experience</h2>
-        <p className="font-body text-ink-soft text-[20px] md:text-[21px] text-center max-w-xl">
+        <h2 className="font-display font-extrabold text-ink text-[28px] md:text-[36px] text-center">Experience</h2>
+        <p className="font-body text-ink-soft text-[20px] md:text-[16px] text-center max-w-xl">
           I&apos;ve worked across industries and geographies, mostly in growth, marketing, and communications, and now in tech.
         </p>
       </div>

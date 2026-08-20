@@ -18,39 +18,39 @@
   --body: 'Plus Jakarta Sans', system-ui, sans-serif;
   --display: 'Sora', system-ui, sans-serif;
   --radius: 16px;
-  --font-display: 'Bricolage Grotesque', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-display: 'Nunito', sans-serif;
+  --font-body: 'Readex Pro', sans-serif;
 }
 
 a { color: inherit; }
 
 /* Portfolio theme tokens, light (default) and dark */
 :root {
-  --color-cream: 245 241 235;   /* #f5f1eb page background */
-  --color-surface: 255 255 255; /* white card surfaces */
-  --color-ink: 46 42 56;        /* #2e2a38 primary text */
-  --color-ink-soft: 107 101 119;/* #6b6577 secondary text */
+  --color-cream: 195 179 232;   /* #c3b3e8 purple page background */
+  --color-surface: 250 248 252; /* #faf8fc soft white card surfaces */
+  --color-ink: 45 42 74;        /* #2d2a4a primary text */
+  --color-ink-soft: 90 84 128;  /* secondary text, purple-tinted gray */
 
-  --color-peach-bg: 255 247 244;    --color-peach-border: 252 222 210;
-  --color-sky-bg: 244 250 255;      --color-sky-border: 214 234 248;
-  --color-lav-bg: 250 248 255;      --color-lav-border: 229 220 249;
-  --color-mint-bg: 242 253 247;     --color-mint-border: 211 243 229;
+  --color-peach-bg: 253 221 225;    --color-peach-border: 247 179 189;  /* pink */
+  --color-sky-bg: 213 232 251;      --color-sky-border: 163 202 240;    /* blue */
+  --color-lav-bg: 230 219 250;      --color-lav-border: 203 184 240;    /* lavender/purple */
+  --color-mint-bg: 254 242 210;     --color-mint-border: 249 220 138;   /* yellow */
 
-  --shadow-clay: 8px 8px 20px 0px #d5cdc5, -8px -8px 16px 0px #ffffff;
-  --shadow-clay-sm: 4px 4px 10px 0px #d5cdc5, -4px -4px 8px 0px #ffffff;
+  --shadow-clay: 8px 8px 20px 0px rgba(70,50,120,0.18), -8px -8px 16px 0px #ffffff;
+  --shadow-clay-sm: 4px 4px 10px 0px rgba(70,50,120,0.15), -4px -4px 8px 0px #ffffff;
   --shadow-clay-inset: inset 2px 2px 4px 0px rgba(0,0,0,0.08), inset -2px -2px 4px 0px rgba(255,255,255,0.5);
 }
 
 .dark {
-  --color-cream: 24 22 30;      /* dark page background */
-  --color-surface: 38 35 46;    /* dark card surfaces */
-  --color-ink: 240 237 245;     /* light primary text */
-  --color-ink-soft: 168 162 182;/* light secondary text */
+  --color-cream: 42 32 64;      /* dark purple page background */
+  --color-surface: 54 42 78;    /* dark card surfaces */
+  --color-ink: 238 233 250;     /* light primary text */
+  --color-ink-soft: 178 168 204;/* light secondary text */
 
-  --color-peach-bg: 54 40 40;       --color-peach-border: 92 58 54;
-  --color-sky-bg: 32 44 54;         --color-sky-border: 48 70 88;
-  --color-lav-bg: 44 38 58;         --color-lav-border: 68 56 92;
-  --color-mint-bg: 30 48 42;        --color-mint-border: 44 76 64;
+  --color-peach-bg: 74 40 52;       --color-peach-border: 112 56 74;
+  --color-sky-bg: 34 46 66;         --color-sky-border: 50 74 104;
+  --color-lav-bg: 58 44 84;         --color-lav-border: 84 60 120;
+  --color-mint-bg: 62 52 30;        --color-mint-border: 100 82 44;
 
   --shadow-clay: 8px 8px 20px 0px rgba(0,0,0,0.45), -8px -8px 16px 0px rgba(255,255,255,0.03);
   --shadow-clay-sm: 4px 4px 10px 0px rgba(0,0,0,0.4), -4px -4px 8px 0px rgba(255,255,255,0.03);
