@@ -75,7 +75,7 @@ export function Hero() {
             Most engineers build. I build and explain.
           </h1>
           <p className="font-body leading-[1.6] text-ink-soft text-[16px] md:text-[18px] w-full">
-            Hi, I&apos;m Macrine! Most junior engineers can build. Fewer can walk a non-technical team through what they built and why it matters. I do both, because I spent years doing the second one professionally before I learned the first.
+            Hi, I&apos;m Macrine! Most software engineers can build. Fewer can walk a non-technical team through what they built and why it matters. I do both, because I spent years doing the second one professionally before I learned the first.
           </p>
         </div>
         <div className="flex gap-4 items-center flex-wrap">
