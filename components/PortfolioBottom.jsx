@@ -98,7 +98,7 @@ export function Speaking() {
         </div>
         <h2 className="font-display font-extrabold text-ink text-[24px] md:text-[32px]">Open to speaking and moderating.</h2>
         <p className="font-body text-ink-soft text-[20px] max-w-2xl leading-[1.6]">
-          Eight years across communications, operations, and now software, plus a year running technical operations and CRM architecture end to end. I bring a systems thinker&apos;s lens to conversations about career change, AI adoption, and what actually makes technical teams work.
+          Seven years in marketing and communications, alongside experience in software engineering and a year running technical operations and CRM architecture end to end. I bring a systems thinker&apos;s lens to conversations about career change, AI adoption, and what actually makes technical teams work.
         </p>
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 w-full">
