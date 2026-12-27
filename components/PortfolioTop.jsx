@@ -102,7 +102,7 @@ export function Hero() {
 
 export function Stats() {
   const stats = [
-    { value: '2+ Yrs', label: 'In Tech', desc: 'Software engineering, AI pipelines & automation systems.', accent: 'peach' },
+    { value: '3+ Yrs', label: 'In Tech', desc: 'Software engineering, AI pipelines & automation systems.', accent: 'peach' },
     { value: '8+ Yrs', label: 'Marketing & Comms', desc: 'Brand strategy, campaign management & editorial work.', accent: 'sky' },
     { value: '7', label: 'Roles Across Industries', desc: 'Spanning tech, media, marketing & operations.', accent: 'lav' },
     { value: '🇰🇪', label: 'Based in Nairobi, Kenya', desc: 'Remote-ready and available for global collaborations.', accent: 'mint' },
