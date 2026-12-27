@@ -155,7 +155,7 @@ export function About() {
       <div className="flex flex-1 flex-col gap-6 items-start w-full">
         <h2 className="font-display font-extrabold text-ink text-[28px] md:text-[36px]">Who I am</h2>
         <p className="font-body leading-[1.6] text-ink-soft text-[16px]">
-          I trained in software engineering at Moringa School. Before software, I ran growth operations, technical infrastructure, and communications at Ascend Growth Partners, a remote-first staffing firm still building its own systems as it grew.
+          I completed Moringa School's full-stack software engineering programme in December 2026. Before software, I ran growth operations, technical infrastructure, and communications at Ascend Growth Partners, a remote-first staffing firm still building its own systems as it grew.
         </p>
         <p className="font-body leading-[1.6] text-ink-soft text-[16px]">
           I know exactly how systems fail in production. I was the one who got the call when they did. That experience made me a better engineer, one who builds for the people who have to use it, not just the machines that run it.
